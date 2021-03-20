@@ -2,10 +2,10 @@ Welcome to the ToolsAndEnvironmentFinal wiki!
 Students Managements:
 Functional Requirements:
 -System:
-. The management system has a login, password recovery, registration features.
-. The system will send verification mail when students register an account.
-. The system will update the latest news every day.
-. The system will notify students before maintenance 1 day.
+. The management system has login, password recovery, registration features.`<br/>`
+. The system will send verification mail when students register an account.`<br/>`
+. The system will update the latest news every day.`<br/>`
+. The system will notify students before maintenance 1 day.`<br/>`
 -Admin:
 . Admin can add, edit or remove student accounts.
 . Admin can search student by student id or class id.
