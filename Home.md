@@ -1,26 +1,26 @@
-Welcome to the ToolsAndEnvironmentFinal wiki!
-Students Managements:
-Functional Requirements:
--System:
-. The management system has login, password recovery, registration features.`<br/>`
-. The system will send verification mail when students register an account.`<br/>`
-. The system will update the latest news every day.`<br/>`
-. The system will notify students before maintenance 1 day.`<br/>`
--Admin:
-. Admin can add, edit or remove student accounts.
-. Admin can search student by student id or class id.
-. Admin can update course time on Students’ schedules.
--Students:
-. Students can check their own personal information in the account.
-. Students can update information in the account.
-. Students can check the schedule every day.
-. Students can check their marks in the account.
-. Students can check their tuition every semester.
-. Students can use contact/support features.
-Non-Functional Requirements:
-. App/Web runs fast and smooth.
-. End session after 10 minutes account idle.
-. The user interface is friendly (easy to use).
-. Backup student's information database auto or manual.
+Welcome to the ToolsAndEnvironmentFinal wiki!<br/>
+Students Managements:<br/>
+Functional Requirements:<br/>
+-System:<br/>
+. The management system has login, password recovery, registration features.<br/>
+. The system will send verification mail when students register an account.<br/>
+. The system will update the latest news every day.<br/>
+. The system will notify students before maintenance 1 day.<br/>
+-Admin:<br/>
+. Admin can add, edit or remove student accounts.<br/>
+. Admin can search student by student id or class id.<br/>
+. Admin can update course time on Students’ schedules.<br/>
+-Students:<br/>
+. Students can check their own personal information in the account.<br/>
+. Students can update information in the account.<br/>
+. Students can check the schedule every day.<br/>
+. Students can check their marks in the account.<br/>
+. Students can check their tuition every semester.<br/>
+. Students can use contact/support features.<br/>
+Non-Functional Requirements:<br/>
+. App/Web runs fast and smooth.<br/>
+. End session after 10 minutes account idle.<br/>
+. The user interface is friendly (easy to use).<br/>
+. Backup student's information database auto or manual.<br/>
 . Autosave process when account disconnect suddenly.
 
