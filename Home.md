@@ -1,7 +1,7 @@
 Welcome to the ToolsAndEnvironmentFinal wiki!
 Students Managements:
 Functional Requirements:
--	System:
+-System:
 . The management system have login, password recover, registeration features.
 . The system will send verification mail when students register account.
 . The system will update latest news every day.
@@ -10,7 +10,7 @@ Functional Requirements:
 . Admin can add, edit or remove student accounts.
 . Admin can search student by student id or class id.
 . Admin can update course time on Students’ schedule.
--	Students:
+-Students:
 . Students can check their own personal information in account.
 . Students can update information in account.
 . Students can check schedule every day.
