@@ -10,13 +10,13 @@ Functional Requirements:<br/>
 . Admin can add, edit or remove student accounts.<br/>
 . Admin can search student by student id or class id.<br/>
 . Admin can update course time on Students’ schedules.<br/>
--Students:<br/>
-. Students can check their own personal information in the account.<br/>
-. Students can update information in the account.<br/>
-. Students can check the schedule every day.<br/>
-. Students can check their marks in the account.<br/>
-. Students can check their tuition every semester.<br/>
-. Students can use contact/support features.<br/>
+-Employee:<br/>
+. Employee can check their own personal information in the account.<br/>
+. Employee can update information in the account.<br/>
+. Employee can check the schedule every day.<br/>
+. Employee can check their marks in the account.<br/>
+. Employee can check their tuition every semester.<br/>
+. Employee can use contact/support features.<br/>
 Non-Functional Requirements:<br/>
 . App/Web runs fast and smooth.<br/>
 . End session after 10 minutes account idle.<br/>
