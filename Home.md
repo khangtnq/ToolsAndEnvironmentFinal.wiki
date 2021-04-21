@@ -14,7 +14,7 @@ Functional Requirements:<br/>
 . Employee can check their own personal information in the account.<br/>
 . Employee can update information in the account.<br/>
 . Employee can check the schedule every day.<br/>
-. Employee can check their marks in the account.<br/>
+. Employee can check their working hours and salary in the account.<br/>
 . Employee can check their tuition every semester.<br/>
 . Employee can use contact/support features.<br/>
 Non-Functional Requirements:<br/>
