@@ -26,5 +26,5 @@ Non-Functional Requirements:<br/>
 
 <strong>Main screen</strong><be>
 <p>Used to navigate between screen, can be used to open all other screens</p>
-<img src="img_girl.jpg" alt="Girl in a jacket">
+<img src="https://user-images.githubusercontent.com/40013740/115546898-cb705a00-a2cf-11eb-9c21-b9295070bdc2.PNG" alt="Girl in a jacket">
 
