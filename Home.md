@@ -24,6 +24,7 @@ Non-Functional Requirements:<br/>
 . Backup employeeinformation database auto or manual.<br/>
 . Autosave process when account disconnect suddenly.</br></br>
 
-<strong>Main screen<strong>
+<strong>Main screen</strong><br>
 Used to navigate between screen, can be used to open all other screens
+<img src="img_girl.jpg" alt="Girl in a jacket">
 
