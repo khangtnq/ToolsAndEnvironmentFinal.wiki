@@ -8,7 +8,7 @@ Functional Requirements:<br/>
 . The system will notify employee before maintenance 1 day.<br/>
 -Admin:<br/>
 . Admin can add, edit or remove employee accounts.<br/>
-. Admin can search student by employee id or name.<br/>
+. Admin can search employee by employee id or name and can see the employee details.<br/>
 . Admin can update work time on employee ’ schedules.<br/>
 -Employee:<br/>
 . Employee can check their own personal information in the account.<br/>
