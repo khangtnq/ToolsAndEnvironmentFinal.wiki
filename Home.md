@@ -22,5 +22,8 @@ Non-Functional Requirements:<br/>
 . End session after 10 minutes account idle.<br/>
 . The user interface is friendly (easy to use).<br/>
 . Backup employeeinformation database auto or manual.<br/>
-. Autosave process when account disconnect suddenly.
+. Autosave process when account disconnect suddenly.</br></br>
+
+<strong>Main screen<strong>
+Used to navigate between screen, can be used to open all other screens
 
