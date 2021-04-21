@@ -26,5 +26,14 @@ Non-Functional Requirements:<br/>
 
 <strong>Main screen</strong><be>
 <p>Used to navigate between screen, can be used to open all other screens</p>
-<img src="https://user-images.githubusercontent.com/40013740/115546898-cb705a00-a2cf-11eb-9c21-b9295070bdc2.PNG" alt="Girl in a jacket">
+<img src="https://user-images.githubusercontent.com/40013740/115546898-cb705a00-a2cf-11eb-9c21-b9295070bdc2.PNG" alt="Main screen">
+
+<strong>Add or detail screen</strong><be>
+<p>Add new employee or reveal details of an employee.</p>
+<img src="https://user-images.githubusercontent.com/40013740/115546898-cb705a00-a2cf-11eb-9c21-b9295070bdc2.PNG" alt="AddOrDetail">
+
+<strong>Search screen</strong><be>
+<p>Search for employees, can choose an employee on the table and delete him/her, can reveal details of that employee.</p>
+<img src="https://user-images.githubusercontent.com/40013740/115546898-cb705a00-a2cf-11eb-9c21-b9295070bdc2.PNG" alt="Search screen">
+
 
